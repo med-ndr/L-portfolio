@@ -70,4 +70,3 @@ The website features a dark interface inspired by L's mysterious personality, co
 
 *The truth is hidden in the details.*
 
-**© 2026 Mohamed. All Rights Reserved.**
