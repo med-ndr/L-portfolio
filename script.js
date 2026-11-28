@@ -1,7 +1,15 @@
-function showMessage() {
-    alert("L already knew you would click this.");
-}
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
 
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
 /* Scroll Animation */
 
 const sections = document.querySelectorAll(".section");
