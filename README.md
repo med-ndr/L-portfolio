@@ -20,7 +20,6 @@ This project combines a minimalist noir aesthetic with a terminal-inspired inter
 - HTML5
 - CSS3
 - JavaScript
-- Intersection Observer API
 
 ## Project Structure
 
